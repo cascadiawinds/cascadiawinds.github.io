@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Cascadia Winds//Dances with Winds//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:dances-with-winds-2027-01-09@cascadiawinds.github.io
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=America/Los_Angeles:20270109T150000
+DTEND;TZID=America/Los_Angeles:20270109T163000
+SUMMARY:Dances with Winds — Cascadia Winds
+DESCRIPTION:Cascadia Winds performs Dances with Winds\, works by Ferenc Fa
+ rkas\, Paul Valjean\, Astor Piazzolla\, Ottorino Respighi\, Andrejs Janso
+ ns\, and Arturo Márquez. Free admission\; donations accepted. More info:
+  https://cascadiawinds.github.io
+LOCATION:First Lutheran Church\, 10207 NE 183rd St.\, Bothell\, WA 98011
+URL:https://cascadiawinds.github.io
+END:VEVENT
+END:VCALENDAR
